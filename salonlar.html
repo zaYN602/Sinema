@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salonlar — Anadolu Perde</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="ust-menu">
+    <div class="kapsayici ust-menu-ic">
+      <a href="index.html" class="logo">ANADOLU PERDE</a>
+      <nav aria-label="Ana menü">
+        <ul class="nav-liste">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="salonlar.html" class="aktif">Salonlar</a></li>
+          <li><a href="salon-tipleri.html">Salon Tipleri</a></li>
+          <li><a href="iletisim.html">Hakkımızda &amp; Öner</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="kapsayici">
+    <section class="sayfa-baslik">
+      <span class="ust-etiket">ANADOLU YAKASI LİSTESİ</span>
+      <h1>İncelenen Sinema Salonları</h1>
+      <p class="aciklama">Salon tipine göre filtreleyerek koltuk düzenini, ideal sıraları ve ulaşım özetini karşılaştır.</p>
+    </section>
+
+    <section class="filtre-alani" aria-label="Salon tipine göre filtreleme">
+      <input type="radio" name="tip-filtre" id="f-tumu" checked>
+      <input type="radio" name="tip-filtre" id="f-imax">
+      <input type="radio" name="tip-filtre" id="f-gold">
+      <input type="radio" name="tip-filtre" id="f-premium">
+      <input type="radio" name="tip-filtre" id="f-standart">
+
+      <div class="filtre-cubugu">
+        <label for="f-tumu">Tümü (4)</label>
+        <label for="f-imax">IMAX</label>
+        <label for="f-gold">Gold Class</label>
+        <label for="f-premium">Infinity / Premium</label>
+        <label for="f-standart">Standart</label>
+      </div>
+
+      <article class="salon-karti imax">
+        <div class="salon-karti-gorsel">
+          <img src="images/yer-tutucu.svg" alt="Akasya AVM IMAX salonu genel görünüm fotoğrafı (16:9)">
+        </div>
+        <div class="salon-karti-bilgi">
+          <div class="kart-ust">
+            <span class="etiket etiket-imax">IMAX</span>
+            <span class="ilce">Acıbadem / Üsküdar</span>
+          </div>
+          <h2>Akasya AVM — IMAX</h2>
+          <p class="aciklama">Yüksek kavisli perde ve güçlü akustik. Aksiyon, bilim kurgu ve görsel efekt ağırlıklı filmler için öne çıkar.</p>
+          <p class="ilce">Ulaşım: M4 Ünalan Metrosu ve Uzunçayır Metrobüs alt geçit bağlantısı.</p>
+        </div>
+        <div class="salon-karti-aksiyon">
+          <span class="ozet-etiket">İdeal Sıra</span>
+          <span class="sira-bilgi kod">H ve I (Orta)</span>
+          <a href="akasya-imax.html" class="btn btn-ana">Detaylı İncele</a>
+        </div>
+      </article>
+
+      <article class="salon-karti gold">
+        <div class="salon-karti-gorsel">
+          <img src="images/yer-tutucu.svg" alt="Metrogarden AVM Gold Class salonu genel görünüm fotoğrafı (16:9)">
+        </div>
+        <div class="salon-karti-bilgi">
+          <div class="kart-ust">
+            <span class="etiket etiket-gold">Gold Class</span>
+            <span class="ilce">Ümraniye / Çekmeköy</span>
+          </div>
+          <h2>Metrogarden AVM — Gold Class</h2>
+          <p class="aciklama">İkili yatabilen koltuk düzeni ve az koltuk kapasitesi sayesinde sessiz ve konforlu izleme deneyimi sunar.</p>
+          <p class="ilce">Ulaşım: M5 Necip Fazıl Metro durağı direkt AVM girişi.</p>
+        </div>
+        <div class="salon-karti-aksiyon">
+          <span class="ozet-etiket">İdeal Sıra</span>
+          <span class="sira-bilgi kod">C ve D (Orta İkili)</span>
+          <a href="metrogarden-gold.html" class="btn btn-ana">Detaylı İncele</a>
+        </div>
+      </article>
+
+      <article class="salon-karti premium">
+        <div class="salon-karti-gorsel">
+          <img src="images/yer-tutucu.svg" alt="Hilltown AVM Infinity salonu genel görünüm fotoğrafı (16:9)">
+        </div>
+        <div class="salon-karti-bilgi">
+          <div class="kart-ust">
+            <span class="etiket etiket-premium">Infinity / Premium</span>
+            <span class="ilce">Küçükyalı / Maltepe</span>
+          </div>
+          <h2>Hilltown AVM — Infinity</h2>
+          <p class="aciklama">Geniş diz mesafesi, modern koltuklar ve keskin projeksiyon ile hem konfor hem görüntü dengesini korur.</p>
+          <p class="ilce">Ulaşım: M4 Küçükyalı Metrosu yürüme mesafesi, Marmaray yakın.</p>
+        </div>
+        <div class="salon-karti-aksiyon">
+          <span class="ozet-etiket">İdeal Sıra</span>
+          <span class="sira-bilgi kod">F ve G (Merkez)</span>
+          <a href="hilltown-infinity.html" class="btn btn-ana">Detaylı İncele</a>
+        </div>
+      </article>
+
+      <article class="salon-karti standart">
+        <div class="salon-karti-gorsel">
+          <img src="images/yer-tutucu.svg" alt="Maltepe Piazza AVM Standart salon genel görünüm fotoğrafı (16:9)">
+        </div>
+        <div class="salon-karti-bilgi">
+          <div class="kart-ust">
+            <span class="etiket etiket-standart">Standart</span>
+            <span class="ilce">Cevizli / Maltepe</span>
+          </div>
+          <h2>Maltepe Piazza AVM — Standart</h2>
+          <p class="aciklama">Ulaşımı kolay, düzenli bakımlı ve uygun bilet fiyatıyla günlük sinema ziyaretleri için pratik bir salon.</p>
+          <p class="ilce">Ulaşım: M4 Esenkent Metro durağı direkt AVM bağlantısı.</p>
+        </div>
+        <div class="salon-karti-aksiyon">
+          <span class="ozet-etiket">İdeal Sıra</span>
+          <span class="sira-bilgi kod">G ve H (Orta)</span>
+          <a href="maltepe-piazza.html" class="btn btn-ana">Detaylı İncele</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="bolum">
+      <h2 class="bolum-baslik">Sıradaki Çekimler — Yakında Eklenecek Salonlar</h2>
+      <div class="grid-3">
+        <article class="kart">
+          <span class="ilce">Üsküdar</span>
+          <h3>Emaar Square AVM — IMAX</h3>
+          <p class="aciklama">Salon içi görüş açısı ve koltuk aralığı çekimleri planlama aşamasında.</p>
+          <span class="pasif-etiket">Yakında Eklenecek</span>
+        </article>
+
+        <article class="kart">
+          <span class="ilce">Kartal</span>
+          <h3>Anatolium Marmara — Premium</h3>
+          <p class="aciklama">Geniş oturma düzeni ve perde mesafesi ölçümleri sıradaki saha gezisinde eklenecek.</p>
+          <span class="pasif-etiket">Yakında Eklenecek</span>
+        </article>
+
+        <article class="kart">
+          <span class="ilce">Üsküdar</span>
+          <h3>Capitol AVM — Spectrum</h3>
+          <p class="aciklama">Orta sıra ve ön köşe açı karşılaştırma kareleri çekim takviminde yer alıyor.</p>
+          <span class="pasif-etiket">Yakında Eklenecek</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici alt-bilgi-ic">
+      <p>Anadolu Perde — İstanbul Anadolu Yakası Sinema Salonları İç Mekan ve Koltuk Rehberi</p>
+      <div class="alt-linkler">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="salonlar.html">Salonlar</a>
+        <a href="salon-tipleri.html">Salon Tipleri</a>
+        <a href="iletisim.html">Hakkımızda &amp; Öner</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
